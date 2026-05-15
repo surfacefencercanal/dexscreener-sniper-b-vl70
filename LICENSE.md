@@ -1,4 +1,4 @@
-# 
+# new dexscreener sniper bot | arbitrage-opportunities + rug-pull-detection offers the most advanced dexscreener sniper bot, with arbitrage-opportunities and rug-pull-detection.
 
 
 
